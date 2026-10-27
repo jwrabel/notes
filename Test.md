@@ -1,6 +1,6 @@
 Hello!
 
-```
+```java
 This is my note
 ```
 
